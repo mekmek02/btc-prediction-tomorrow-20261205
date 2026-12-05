@@ -2,16 +2,19 @@
 
 Anchored to live data given 2026-12-04 17:15 UTC: BTC at $50,711,
 down 5.75% in 24h, pinned just above the $50,000 round number.
+Revision: name the Dec 6 close (the day after entries close), show
+the -2.0% math from spot, and chain rally-selling at $51,500 to a
+$50,000 crack and stops toward $49,500, with $52,200 invalidation.
 Offline and deterministic, as the program/v1 harness requires.
 """
 
 import os
 
 ENTRY = (
-    "BTC closes tomorrow at $49,680, down 2.0%: a 5.75% 24h slide "
-    "to $50,711 leaves it pinned to the $50,000 round number, where "
-    "trapped longs selling rallies should crack support and trip "
-    "stops below it. Reclaiming $52,200 invalidates the call."
+    "BTC closes Dec 6 at $49,680 (-2.0% from $50,711): after a 5.75% "
+    "24h slide, rallies into $51,500 should draw trapped-long selling, "
+    "crack $50,000 support, and trip stops toward $49,500. A reclaim "
+    "of $52,200, not a bounce, invalidates it."
 )
 
 
